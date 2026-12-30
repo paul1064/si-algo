@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/hero.jpg" alt="si-algo Hero" width="100%" /></p>
+
 # 5D Triad Forge v4.0 Ultra — Genie 4 × Local Triad World (`si-algo`)
 
 Interactive `16:9` real-time world studio combining a **zero-cost playable 60 fps 3D Twin (16 Archetypes)** with **Google Genie 4 (`models/genie-4`, 24 fps WebRTC `v1beta`)**, **180-BPM B-Minor Tekno FFT Sync**, **Binary Min-Heap A* Escape Oracle**, **4-Track Acid-303 SMF MIDI Forge**, and **Prepaid World-Coins** — co-directed by local **`agy`**, **`grok`**, and **`claude`** CLIs through the **Sovereign Integral (`si-algo`)** gate.
